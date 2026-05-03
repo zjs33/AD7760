@@ -1,0 +1,34 @@
+# Vivado 生成文件
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.jou
+*.log
+*.backup.jou
+*.backup.log
+*.strwe
+
+# 综合/实现输出
+*.dcp
+*.edif
+*.vdi
+*.xrf
+
+# 编译位流
+*.bit
+*.bin
+*.mcs
+*.prm
+*.svf
+
+# 临时文件
+*.tmp
+*.swp
+*.bak
+*~
+Thumbs.db
+Desktop.ini
